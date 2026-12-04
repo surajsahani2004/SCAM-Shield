@@ -33,6 +33,10 @@ Open the local URL printed by Streamlit. An internet connection is required for 
 
 Community Cloud installs the root `requirements.txt` and reads `.streamlit/config.toml`. Keep the participant-level survey in the restricted research copy. [Streamlit deployment documentation](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
 
+## Deploy on Render
+
+Open [Deploy SCAM-Shield to Render](https://render.com/deploy?repo=https://github.com/surajsahani2004/SCAM-Shield), connect the GitHub repository if prompted, and apply the Blueprint. It creates one Free Python web service in Singapore and uses Python 3.12. The build installs binary wheels from `requirements.txt`, and the service listens on Render’s assigned port. The app requires no secrets. Use **Manual Deploy** in Render to release later commits.
+
 ## Research modes
 
 The shared ZIP includes the fitted pipeline, whole-cohort charts and aggregate evaluation results. Authorized researchers can supply the separately controlled survey file to enable subgroup filtering and reproduce the holdout evaluation. The shared ZIP excludes participant-level records. [Private dataset requirements](docs/PRIVATE_DATASET.md)
