@@ -6,6 +6,6 @@ services:
     region: singapore
     branch: main
     autoDeployTrigger: "off"
-    buildCommand: python -m pip install --only-binary=:all: -r requirements.txt
+    buildCommand: "python -m pip install --only-binary=:all: -r requirements.txt"
     startCommand: python -m streamlit run app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true
     healthCheckPath: /_stcore/health
