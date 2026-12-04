@@ -1,0 +1,146 @@
+{
+  "survey": {
+    "respondents": 35,
+    "questions": 15,
+    "mean_cognitive": 3.4571428571428573,
+    "scenario_correct": {
+      "QR payment": 20,
+      "SBI domain": 17,
+      "Fake credit SMS": 31,
+      "Fake utility APK": 26,
+      "Digital arrest": 27
+    },
+    "distributions": {
+      "Age group": {
+        "18–20": 18,
+        "21–23": 14,
+        "24 and above": 3
+      },
+      "Stream": {
+        "Computer Science / IT / Engineering": 17,
+        "Arts / Humanities": 8,
+        "Commerce / Management": 6,
+        "Science (Non-CS/IT)": 4
+      },
+      "Level of study": {
+        "Undergraduate (B.Sc. / B.Com / B.A. / BMS / B.Tech)": 28,
+        "Postgraduate (M.Sc. / M.Com / M.A. / MCA)": 7
+      },
+      "Daily UPI transactions": {
+        "More than 5 transactions": 12,
+        "0–2 transactions": 12,
+        "3–5 transactions": 11
+      },
+      "Confidence level": {
+        "Somewhat Confident": 21,
+        "Very Confident (I can spot any scam)": 12,
+        "Not Confident": 2
+      },
+      "Public Wi-Fi usage": {
+        "Never": 22,
+        "Sometimes": 13
+      },
+      "Third-party APK installation": {
+        "No": 26,
+        "Yes": 9
+      },
+      "URL check frequency": {
+        "Always": 20,
+        "Sometimes": 11,
+        "Rarely / Never": 4
+      },
+      "PIN reuse": {
+        "Only for non-important apps": 15,
+        "Yes, for most apps": 10,
+        "No, every PIN/password is unique": 10
+      },
+      "Victimization": {
+        "Lost money": 15,
+        "Never": 13,
+        "Almost lost": 7
+      }
+    },
+    "cognitive_scores": {
+      "0": 1,
+      "1": 2,
+      "2": 7,
+      "3": 6,
+      "4": 8,
+      "5": 11
+    },
+    "very_confident": 12,
+    "penalized": 4,
+    "high_risk": 19
+  },
+  "evaluation": {
+    "responses": 35,
+    "train": 24,
+    "test": 11,
+    "high_risk": 19,
+    "test_high_risk": 6,
+    "very_confident": 12,
+    "penalized": 4,
+    "metrics": {
+      "Logistic Regression": {
+        "Accuracy": 0.8181818181818182,
+        "F1-Score": 0.8333333333333334,
+        "Precision": 0.8333333333333334,
+        "Recall": 0.8333333333333334,
+        "Confusion matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      "Decision Tree": {
+        "Accuracy": 0.9090909090909091,
+        "F1-Score": 0.9090909090909091,
+        "Precision": 1.0,
+        "Recall": 0.8333333333333334,
+        "Confusion matrix": [
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      "Random Forest": {
+        "Accuracy": 1.0,
+        "F1-Score": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "Confusion matrix": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    "scenarios": {
+      "QR payment": 20,
+      "SBI domain": 17,
+      "Fake credit SMS": 31,
+      "Fake utility APK": 26,
+      "Digital arrest": 27
+    },
+    "loss": {
+      "Lost money": 15,
+      "Almost lost": 7,
+      "Never": 13
+    }
+  }
+}

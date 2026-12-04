@@ -1,0 +1,35 @@
+{
+  "responses": 35,
+  "train": 24,
+  "test": 11,
+  "high_risk": 19,
+  "test_high_risk": 6,
+  "very_confident": 12,
+  "penalized": 4,
+  "metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.8181818181818182,
+      "F1-Score": 0.8333333333333334
+    },
+    "Decision Tree": {
+      "Accuracy": 0.9090909090909091,
+      "F1-Score": 0.9090909090909091
+    },
+    "Random Forest": {
+      "Accuracy": 1.0,
+      "F1-Score": 1.0
+    }
+  },
+  "scenarios": {
+    "QR payment": 20,
+    "SBI domain": 17,
+    "Fake credit SMS": 31,
+    "Fake utility APK": 26,
+    "Digital arrest": 27
+  },
+  "loss": {
+    "Lost money": 15,
+    "Almost lost": 7,
+    "Never": 13
+  }
+}

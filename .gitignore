@@ -1,0 +1,49 @@
+# Private participant data and local exports
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+/private/
+/private-data/
+
+# Credentials and local secrets
+.env
+.env.*
+.venv
+.streamlit/secrets.toml
+secrets.toml
+secrets.json
+credentials
+credentials.*
+.aws/
+.ssh/
+.netrc
+_netrc
+.git-credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python environments, tooling and caches
+.venv*/
+venv/
+env/
+.python*/
+.runtime-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local installers, archives and editor files
+*.exe
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
